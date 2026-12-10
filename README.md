@@ -10,6 +10,11 @@ databases with their rules switched off, and sign-up endpoints anyone can hit a 
 reads `SKILL.md`) that audits **your repository's actual files**, never generic best practice,
 and reports every gap with `file:line` evidence before touching any code.
 
+![vibe-audit report on the deliberately vulnerable demo app](docs/report.png)
+
+<sub>A real run on [`examples/vulnerable-app`](examples/vulnerable-app), a deliberately insecure
+Next.js + Supabase app. Full report: [`AUDIT.md`](examples/vulnerable-app/AUDIT.md).</sub>
+
 ## What it checks
 
 **The five gaps** that most often ship in AI-built web apps:
@@ -75,6 +80,8 @@ or, for the quick lead list without the agent:
 ```bash
 bash ~/.claude/skills/vibe-audit/scripts/vibe-scan.sh /path/to/repo
 ```
+
+Try it on the bundled demo first: `bash scripts/vibe-scan.sh examples/vulnerable-app`.
 
 The scan is read-only and greps tracked files only. Its hits are leads; the skill turns them into
 verified findings.

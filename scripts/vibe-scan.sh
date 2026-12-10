@@ -35,7 +35,7 @@ git check-ignore -q .env && echo ".env is ignored" || echo ".env is NOT ignored"
 
 # --- Gap 2: client-sent values ---
 scan "Gap 2: decision-making fields read from the request" \
-  '(body|params|query|input|data|args|formData\.get\()[^\n]{0,20}\b(price|amount|total|quantity|qty|discount|coupon|role|isAdmin|is_admin|plan|tier|credits|balance|userId|user_id|ownerId|owner_id|status)\b'
+  '(body|params|query|input|data|args|formData\.get\()[^\n]{0,20}\b(price|amount|total|quantity|qty|discount|coupon|role|isAdmin|is_admin|plan|tier|credits|balance|userId|user_id|ownerId|owner_id|status)\b|\{[^}]*\b(price|amount|total|quantity|qty|discount|coupon|role|isAdmin|plan|tier|credits|userId|ownerId)\b[^}]*\}\s*=\s*(await\s+)?(req|request)\.(json\(\)|body)'
 scan "Gap 2: mass assignment (request object spread into writes)" \
   '(update|create|insert|upsert|set|values)\(\s*\{?\s*\.\.\.(req\.body|body|input|data|params)|Object\.assign\([a-zA-Z]+,\s*(req\.body|body|input)'
 

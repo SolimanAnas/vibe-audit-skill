@@ -1,0 +1,11 @@
+{
+  "name": "vulnerable-app",
+  "private": true,
+  "dependencies": {
+    "next": "15.1.0",
+    "@supabase/supabase-js": "2.47.0",
+    "openai": "4.77.0",
+    "stripe": "17.4.0",
+    "resend": "4.0.1"
+  }
+}
