@@ -50,16 +50,16 @@ Clone into your agent's skills folder:
 
 ```bash
 # Claude Code (all projects)
-git clone https://github.com/SolimanAnas/vibe-audit ~/.claude/skills/vibe-audit
+git clone https://github.com/SolimanAnas/vibe-audit-skill ~/.claude/skills/vibe-audit
 
 # Codex
-git clone https://github.com/SolimanAnas/vibe-audit ~/.codex/skills/vibe-audit
+git clone https://github.com/SolimanAnas/vibe-audit-skill ~/.codex/skills/vibe-audit
 
 # OpenCode
-git clone https://github.com/SolimanAnas/vibe-audit ~/.config/opencode/skills/vibe-audit
+git clone https://github.com/SolimanAnas/vibe-audit-skill ~/.config/opencode/skills/vibe-audit
 
 # Shared agents folder (Qwen Code, Grok and others that read ~/.agents/skills)
-git clone https://github.com/SolimanAnas/vibe-audit ~/.agents/skills/vibe-audit
+git clone https://github.com/SolimanAnas/vibe-audit-skill ~/.agents/skills/vibe-audit
 ```
 
 Or per project: clone into `.claude/skills/vibe-audit` inside the repository.
