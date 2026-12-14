@@ -41,6 +41,8 @@ and CSP, uploads, service workers and CI, built from real audits with real findi
 
 ## How it works
 
+![Review workflow: scope the review, record findings with evidence, and approve fixes individually](docs/review-workflow.png)
+
 1. **What I found**: language, framework, trusted side, data store, identity, deployment.
    Missing things are written "not present", not guessed.
 2. **Verdicts**: each item is `APPLIES` (with `file:line`), `MISSING`, `N/A` or
